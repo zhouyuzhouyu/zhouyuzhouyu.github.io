@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff4df">
+  <title>浮岛防线 · Dragon Shooter</title>
+  <meta name="description" content="Dragon Shooter 是一款免费竖屏策略射击游戏。拖动炮台、击破金宝箱，在浮岛的二十道关卡中搭配武器。查看游戏实机画面与玩法。">
+  <link rel="icon" type="image/webp" href="assets/dragon-head.webp">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body class="sunset" data-edition="sunset">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="mast"><div class="wrap">
+    <a class="brand" href="index.html" aria-label="Dragon Shooter 官网首页"><img src="assets/dragon-head.webp" width="36" height="36" alt="">Dragon Shooter</a>
+    <nav aria-label="主导航"><a href="arsenal.html" data-action="nav_arsenal">武器图鉴</a> <a href="atlas.html" data-action="nav_atlas">关卡航线</a><a href="#gallery" data-action="nav_gameplay">实机画面</a></nav>
+  </div></header>
+  <main id="main">
+    <section class="sun-cover wrap" aria-labelledby="cover-title">
+  <div class="cover-copy">
+    <h1 id="cover-title">守住<br>浮岛防线<span class="red-dot">。</span></h1>
+    <p class="intro">巨龙正沿航道逼近。左右拖动炮台，让自动射出的炮弹击破龙身上的金宝箱，然后为这一局挑选强化。</p>
+    <a class="cta" href="#gallery" data-action="view_gameplay">查看实机画面 <span aria-hidden="true">↘</span></a>
+  </div>
+  <figure class="cover-figure">
+    <img class="cover-art" src="assets/dragon.webp" width="1320" height="880" fetchpriority="high" alt="夕阳下，赤金色巨龙从浮岛遗迹上空俯冲而来">
+    <figcaption class="facts"><span><b>20</b> 道关卡</span><span><b>10</b> 种武器</span><span>离线续局</span></figcaption>
+  </figure>
+</section>
+
+    <section id="gallery" class="gallery wrap" aria-labelledby="gallery-title">
+      <div class="gallery-visual"><a class="shot-link" href="assets/battle.webp" data-fullscreen aria-label="放大当前实机截图"><img class="screen" id="screen" src="assets/battle.webp" width="540" height="960" loading="lazy" alt="浮岛战场中蜿蜒前进的龙身和底部炮台"><span aria-hidden="true">⌕ 放大</span></a></div>
+      <div class="gallery-copy">
+        <h2 id="gallery-title">实机画面</h2>
+        <p class="section-lead">一只手移动炮台，另一种打法从下一只宝箱开始。</p>
+        <div class="shot-choices" aria-label="选择实机画面"><button type="button" aria-pressed="true" data-shot="battle">战斗</button>
+<button type="button" aria-pressed="false" data-shot="upgrade">宝箱强化</button>
+<button type="button" aria-pressed="false" data-shot="loadout">武器编队</button></div>
+        <p id="shot-caption" aria-live="polite">炮台会自动开火。左右拖动，让向上的炮弹打中龙身或金宝箱。</p>
+      </div>
+    </section>
+    <section class="about wrap" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">关于游戏</h2>
+      <div><h3>免费竖屏射击</h3><p>Dragon Shooter 目前处于封测阶段，公开下载尚未开放。</p></div>
+      <div><h3>随时继续上一局</h3><p>游戏将战斗进度保存在设备上。回到大厅，选择「继续关卡」即可从检查点接着玩。</p></div>
+    </section>
+  </main>
+  <footer class="wrap"><span>Dragon Shooter</span><div class="footer-links"><a href="#about" data-action="nav_about">关于游戏</a><a href="privacy.html" data-action="privacy">隐私说明</a></div></footer>
+  <dialog id="lightbox" aria-label="实机截图大图"><button type="button" id="close-lightbox" aria-label="关闭大图">关闭 ×</button><img id="lightbox-image" alt=""></dialog>
+</body>
+</html>
